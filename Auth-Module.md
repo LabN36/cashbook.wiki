@@ -1,0 +1,1 @@
+This section will discuss the various approach and possibility of the auth modules
